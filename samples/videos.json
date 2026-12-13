@@ -1,0 +1,26 @@
+[
+  {
+    "video_id": "vid001",
+    "channel_id": "chan_alpha",
+    "channel_title": "Alpha Gaming (fictional)",
+    "title": "GTA 6 Trailer Breakdown: Every Detail You Missed",
+    "published_at": "2026-11-02T15:00:00Z",
+    "view_count": 30000
+  },
+  {
+    "video_id": "vid002",
+    "channel_id": "chan_alpha",
+    "channel_title": "Alpha Gaming (fictional)",
+    "title": "Top 10 RDR2 Secrets",
+    "published_at": "2026-10-20T15:00:00Z",
+    "view_count": 2100
+  },
+  {
+    "video_id": "vid003",
+    "channel_id": "chan_bravo",
+    "channel_title": "Bravo Plays (fictional)",
+    "title": "GTA 6 vs GTA 5 Realism Comparison",
+    "published_at": "2026-11-10T18:30:00Z",
+    "view_count": 145000
+  }
+]
