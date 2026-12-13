@@ -17,3 +17,6 @@ data/
 .idea/
 Thumbs.db
 .DS_Store
+
+# Personal notes, kept local
+DEVLOG.md
